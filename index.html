@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mercado Oculto — Juego (Ficción)</title>
+
+  <!-- Fuente estilo grafiti -->
+  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Rubik:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Mercado Oculto (ficción)</h1>
+    <p class="lead">Gestiona la venta de artefactos ficticios. Toma decisiones, calcula riesgos y evita las redadas.</p>
+
+    <section class="status">
+      <div>Saldo: <strong><span id="balance">0</span></strong> ⸱ Reputación: <strong><span id="rep">0</span></strong> ⸱ Calor: <strong><span id="heat">0</span></strong></div>
+    </section>
+
+    <section class="controls">
+      <label for="dayCount">Días jugados:</label>
+      <span id="dayCount">0</span>
+
+      <button id="hideBtn" class="btn">Esconder mercancía</button>
+      <button id="bribeBtn" class="btn">Sobornar</button>
+      <button id="endDayBtn" class="btn">Terminar día</button>
+      <button id="buyBtn" class="btn">Comprar faltantes</button>
+      <button id="resetBtn" class="btn danger">Reiniciar juego</button>
+    </section>
+
+    <section class="selection">
+      <h2>Seleccionar productos para vender</h2>
+      <p class="meta">Marca los productos y ajusta la cantidad que quieres vender de cada uno. El botón venderá hasta la cantidad indicada, respetando el stock disponible.</p>
+      <div id="selectionPanel" class="grid"></div>
+      <div class="selection-actions">
+        <button id="sellSelectedBtn" class="btn primary">Vender seleccionados</button>
+        <button id="selectAllBtn" class="btn">Marcar todo</button>
+        <button id="clearSelectionBtn" class="btn">Desmarcar todo</button>
+      </div>
+    </section>
+
+    <section class="market">
+      <h2>Mercado — Artefactos disponibles</h2>
+      <div id="items" class="grid"></div>
+    </section>
+
+    <section class="log">
+      <h2>Registro de eventos</h2>
+      <div id="logList"></div>
+    </section>
+
+    <footer class="footer">
+      <small>Ficción — no contiene instrucciones reales. Estética grafiti aplicada: fondos, tipografías y dibujos estilo mural.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
